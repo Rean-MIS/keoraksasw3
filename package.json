@@ -1,0 +1,23 @@
+{
+  "name": "realtimesw3",
+  "version": "1.0.0",
+  "description": "Real-Time Chat Application using Node.js and Socket.IO",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "vercel dev"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "socket.io",
+    "realtime-chat"
+  ],
+  "dependencies": {
+    "express": "^5.3.0",
+    "socket.io": "^4.8.4"
+  },
+  "devDependencies": {
+    "vercel": "^65.2.0"
+  }
+}
